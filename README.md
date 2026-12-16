@@ -2,7 +2,7 @@
 
 Where developers focus on code, architecture, performance, and engineering, I would focus on the big picture of "what are we trying to do" and the user experience, the feature set, and the way the product will get used.
 
-Lead Product Manager at weDevs, former PM at Poptin & Premio.
+Working as a Product Manager at Awesome Motive Inc. Former PM @ weDevs, Poptin & Premio.
 
 I'm a writer by day, a reader by night. I bring together a team and rally them around. My job is to tackle business problems and work with other teams to solve customer issues with unique and innovative solutions. I take raw technology and make something great out of it.
 
